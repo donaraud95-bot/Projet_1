@@ -1,0 +1,200 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    border: 2px solid green;
+}
+.section_haut{
+    background-image: url(images/about-3.webp);
+    background-size: cover;
+    height: 500px;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 60%;
+    margin: auto;
+    padding-top: 20px;
+}
+nav,nav ul{
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    list-style: none;
+}
+nav ul a{
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+}
+.Sh_div1 span{
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+.Sh_div2{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    margin: auto;
+    margin-top: 150px;
+    color: white;
+    gap: 8px;
+}
+.Sh_div2 span{
+    font-weight: bold;
+}
+.btn_1{
+    background-color: blue;
+    border: none;
+    color: white;
+    padding: 10px 15px;
+}
+.btn_2{
+    background-color: white;
+    border: none;
+    color: black;
+    padding: 8px 15px;
+}
+.section_1{
+    width: 50%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    padding: 50px;
+}
+.fa-star{
+    font-size: 40px;
+}
+.section_2{
+    display: flex;
+    background-color: rgb(245, 254, 255);
+}
+.S2_div2{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    margin: auto;
+    width: 40%;
+    padding: 30px;
+}
+.S2_div3{
+    display: flex;
+    gap: 25px;
+    margin-top: 20px;
+}
+.S2_div3 div{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+.section_3{
+    width: 45%;
+    margin: auto;
+    margin-top: 50px;
+}
+.S3_img{
+    display: flex;
+    gap: 20px;
+}
+.img1{
+    background-image: url(images/img1.jpg);
+    background-size: cover;
+    height: 180px;
+    width: 250px;
+    border-radius: 5px;
+}
+.img3{
+    background-image: url(images/img2.avif);
+    background-size: cover;
+    height: 180px;
+    width: 250px;
+    border-radius: 5px;
+}
+.img2{
+    background-image: url(images/img2.avif);
+    background-size: cover;
+    height: 180px;
+    width: 250px;
+    border-radius: 5px;
+}
+.img1 span,.img2 span,.img3 span{
+    color: white;
+    position: relative;
+    top: 150px;
+}
+.section_4{
+    margin-top: 45px;
+    background-image: url(images/iStockl.jpg);
+    background-size: cover;
+    height: 200px;
+}
+.S4_dv{
+    width: 45%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    padding: 65px 0px;
+}
+.S4_div1{
+    width: 50%;
+}
+input{
+    background-color: white;
+    padding: 5px 20px;
+    border: none;
+    margin-bottom: 10px;
+}
+.S4_div2{
+    display: flex;
+    width: 55%;
+}
+.btn_3{
+    padding: 3px 70px;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+.Customer{
+    width: 20%;
+    margin: auto;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.section_5{
+    width: 50%;
+    margin: auto;
+    display: flex;
+    gap: 20px;
+    padding: 20px 0px;
+    margin-top: 20px;
+}
+.S5_div1{
+    display: flex;
+    gap: 10px;
+}
+.S5_div3{
+    display: flex;
+    gap: 10px;
+}
+.img11,.img22{
+    border-radius: 60px;
+}
+.S5_div2 span,.S5_div4 span{
+    font-weight: bold;
+    font-size: 13px;
+}
+.S5_div2 p,.S5_div4 p{
+    font-size: 12px;
+}
+.fa-star{
+    font-size: 8px;
+    color: gold;
+}
